@@ -5,3 +5,241 @@
 10 - App.jsx
 11 - server.js - src/app/app.ts - src/app/app.html - 2 terminals - mongodb
 12 - server.js - App.jsx - 2 terminals - mongodb
+
+
+
+# FSD LAB – COMPLETE TERMINAL COMMANDS
+
+Main folder:
+`C:\Users\RIKI HOSEN\Desktop\FSD_LAB`
+
+---
+
+## PROGRAM 1 – Student Admission Form (HTML, CSS, JS)
+
+```powershell
+mkdir pgm1
+cd pgm1
+code .
+```
+
+Run: Open `index.html` using Live Server.
+
+## PROGRAM 2 – Weather Viewer
+
+```powershell
+mkdir pgm2
+cd pgm2
+code .
+```
+
+Run: Open `index.html` using Live Server.
+
+## PROGRAM 3 – Portfolio Website
+
+```powershell
+mkdir pgm3
+cd pgm3
+code .
+```
+
+Run: Open `index.html` using Live Server.
+
+## PROGRAM 4 – Node.js HTTP Server / Express API
+
+```powershell
+mkdir pgm4
+cd pgm4
+npm init -y
+npm install express
+code .
+```
+
+Run:
+
+```powershell
+node server.js
+```
+
+## PROGRAM 5 – Contact Manager (MongoDB + Express)
+
+```powershell
+mkdir pgm5
+cd pgm5
+npm init -y
+npm install express mongoose
+code .
+```
+
+Run:
+
+```powershell
+node server.js
+```
+
+## PROGRAM 6 – Project Management CRUD
+
+```powershell
+mkdir pgm6
+cd pgm6
+npm init -y
+npm install express mongoose dotenv
+code .
+```
+
+Run:
+
+```powershell
+node server.js
+```
+
+## PROGRAM 7 – Angular Student Registration
+
+```powershell
+npx @angular/cli new pgm7 --standalone --routing=false --style=css
+cd pgm7
+code .
+```
+
+Run:
+
+```powershell
+npx ng serve
+```
+
+Browser: `http://localhost:4200`
+
+## PROGRAM 8 – Angular Movie Review System
+
+```powershell
+npx @angular/cli new pgm8 --standalone --routing=false --style=css
+cd pgm8
+code .
+```
+
+Run:
+
+```powershell
+npx ng serve
+```
+
+Browser: `http://localhost:4200`
+
+## PROGRAM 9 – React To-do List
+
+```powershell
+npm create vite@latest pgm9 -- --template react
+cd pgm9
+npm install
+code .
+```
+
+Run:
+
+```powershell
+npm run dev
+```
+
+## PROGRAM 10 – React Login and Signup
+
+```powershell
+npm create vite@latest pgm10 -- --template react
+cd pgm10
+npm install
+code .
+```
+
+Run:
+
+```powershell
+npm run dev
+```
+
+## PROGRAM 11 – MEAN Task Manager
+
+```powershell
+mkdir pgm11
+cd pgm11
+npm init -y
+npm install express mongoose cors
+npx @angular/cli new client --standalone --routing=false --style=css
+code .
+```
+
+Run backend (Terminal 1):
+
+```powershell
+node server.js
+```
+
+Run frontend (Terminal 2):
+
+```powershell
+cd client
+npx ng serve
+```
+
+Browser: `http://localhost:4200`
+
+## PROGRAM 12 – MERN Online Book Store
+
+```powershell
+mkdir pgm12
+cd pgm12
+npm init -y
+npm install express mongoose cors
+npm create vite@latest client -- --template react
+cd client
+npm install
+cd ..
+code .
+```
+
+Run backend (Terminal 1):
+
+```powershell
+node server.js
+```
+
+Run frontend (Terminal 2):
+
+```powershell
+cd client
+npm run dev
+```
+
+Browser: Check the Vite URL shown in the terminal (usually `http://localhost:5173`).
+
+---
+
+# IMPORTANT QUICK REVISION
+
+| Technology | Run command |
+|---|---|
+| HTML | Live Server |
+| Node.js | `node server.js` |
+| Express | `node server.js` |
+| Angular | `npx ng serve` |
+| React | `npm run dev` |
+| MongoDB projects | `node server.js` |
+
+# GITHUB – UPLOAD ALL PROGRAMS
+
+First time:
+
+```powershell
+git init
+git add .
+git commit -m "Add FSD lab programs"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/FSD_LAB.git
+git push -u origin main
+```
+
+Future updates:
+
+```powershell
+git add .
+git commit -m "Updated FSD programs"
+git push
+```
