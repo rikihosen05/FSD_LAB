@@ -1,0 +1,43 @@
+
+body {
+  font-family: Arial;
+  background: #f2f4f8;
+  text-align: center;
+}
+
+h2 {
+  color: #263b63;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  margin: 30px auto;
+  width: 350px;
+  border-radius: 10px;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+}
+
+button {
+  padding: 10px;
+  background: #2878d0;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.task {
+  background: #eee;
+  padding: 12px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.delete {
+  background: #e53935;
+  float: right;
+}

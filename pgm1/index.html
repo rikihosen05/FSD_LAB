@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Admission Form</h2>
+
+        <form id="admissionForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="number" id="age" placeholder="Age" required>
+
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>ISE</option>
+                <option>CDS</option>
+                <option>AIML</option>
+                <option>EEE</option>
+            </select>
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <p id="message"></p>
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

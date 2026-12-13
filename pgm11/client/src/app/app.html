@@ -1,0 +1,10 @@
+<h2>Task Manager</h2>
+
+<input [(ngModel)]="task" placeholder="Enter Task">
+<button (click)="add()" [disabled]="!task.trim()">Add Task</button>
+
+<h3>My Tasks</h3>
+
+@for (t of tasks; track t._id) {
+  <p>{{t.name}} <button (click)="delete(t._id)">Delete</button></p>
+}

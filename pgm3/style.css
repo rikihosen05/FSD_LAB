@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px Arial; background: #f4f4f4; color: #34495e; }
+header { background: #2c3e50; color: white; text-align: center; padding: 12px; }
+header p { font-size: 12px; }
+nav a { color: blue; margin: 3px; }
+section { background: white; margin: 12px 5%; padding: 15px; border-radius: 7px; box-shadow: 0 2px 6px #ddd; }
+h3 { border-bottom: 1px solid #70b77e; padding-bottom: 5px; }
+input, textarea, button { display: block; width: 50%; padding: 10px; margin: 5px 0; }
+textarea { height: 55px; }
+button { cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+@media(max-width:600px) {
+    input, textarea, button { width: 100%; }
+    section { margin: 12px 3%; }
+}

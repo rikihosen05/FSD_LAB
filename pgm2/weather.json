@@ -1,0 +1,7 @@
+
+{
+  "Bengaluru": {"temp": 28, "humidity": 65, "wind": 12},
+  "Delhi": {"temp": 32, "humidity": 45, "wind": 10},
+  "Mumbai": {"temp": 30, "humidity": 75, "wind": 15},
+  "Chennai": {"temp": 33, "humidity": 70, "wind": 14}
+}
